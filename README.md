@@ -1,93 +1,453 @@
 # CommonsHome
 
+## Where homes learn how to sell themselves.
 
+CommonsHome is an open-source, modular AI platform for home staging, real estate marketing, spatial intelligence, and listing performance optimization.
 
-## Getting started
+Built under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**, CommonsHome combines computer vision, generative AI, spatial reconstruction, buyer psychology modeling, and real-world analytics into a unified real estate intelligence system.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+The platform is designed to help homeowners, real estate agents, photographers, designers, investors, and developers transform ordinary property photos into fully optimized, market-ready listings.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+---
 
-## Add your files
+# Core Philosophy
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+CommonsHome is built around the idea that real estate presentation should be:
 
+- Open and transparent
+- Community-driven
+- Modular and extensible
+- AI-assisted but human-guided
+- Continuously improving through real-world feedback
+
+CommonsHome treats every property as a living spatial and market system where layouts, staging, photography, marketing, and buyer engagement all influence one another.
+
+---
+
+# System Workflow
+
+```text
+Upload → Analyze → Stage → Optimize → Market → Validate → Learn
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/Roxanne_Ardary/commonshome.git
-git branch -M main
-git push -uf origin main
-```
 
-## Integrate with your tools
+The platform continuously improves recommendations using real listing performance data and market feedback loops.
 
-* [Set up project integrations](https://gitlab.com/Roxanne_Ardary/commonshome/-/settings/integrations)
+---
 
-## Collaborate with your team
+# Modular Architecture
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+CommonsHome uses a modular service-oriented architecture designed for extensibility and long-term scalability.
 
-## Test and Deploy
+## Core Layers
 
-Use the built-in continuous integration in GitLab.
+- Vision & Perception Layer
+- Spatial Intelligence Layer
+- Layout & Staging Engine
+- Rendering & Visualization Layer
+- Photography Intelligence Layer
+- Marketing & Content Layer
+- Market Intelligence Layer
+- Analytics & Feedback Layer
+- Risk & Compliance Layer
+- Collaboration & UX Layer
+- Plugin & Ecosystem Layer
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+---
 
-***
+# Full Feature List
 
-# Editing this README
+# 1. Image Upload & Room Detection
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+- Upload single or multi-angle room photos
+- Support for empty or furnished interiors
+- Floor plan ingestion support
+- AI room classification
+- Structural element detection:
+  - Walls
+  - Doors
+  - Windows
+  - Ceiling boundaries
+- Separation of movable and fixed objects
+- Spatial geometry mapping
 
-## Suggestions for a good README
+---
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+# 2. AI Room Layout Engine
 
-## Name
-Choose a self-explaining name for your project.
+- Automated furniture arrangement generation
+- Traffic flow optimization
+- Focal point detection
+- Multi-layout generation
+- Space efficiency scoring
+- Layout presets:
+  - Luxury
+  - Family-friendly
+  - Investor-focused
+  - Editorial design
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+---
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+# 3. Virtual Furniture & Staging System
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- Drag-and-drop staging tools
+- AI-generated furniture suggestions
+- Interior style presets:
+  - Modern
+  - Scandinavian
+  - Industrial
+  - Rustic
+  - Luxury Minimalism
+- Automatic furniture scaling
+- Shadow-aware rendering
+- Occlusion-aware placement
+- Community furniture asset packs
+- Blender-compatible imports
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+---
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+# 4. AI Photography Optimization Engine
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+- Best-angle recommendations
+- Camera position guidance
+- Lighting optimization
+- Natural light analysis
+- Exposure balancing
+- Lens distortion guidance
+- Photographer shot-list generation
+- Mobile guided capture mode
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+---
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+# 5. Automated Listing Content Generator
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+- AI-generated MLS descriptions
+- SEO-optimized property copy
+- Social media content generation
+- Headline A/B testing variants
+- Tone customization:
+  - Luxury
+  - Family-focused
+  - Investment-focused
+  - Neutral factual
+- Property feature extraction
+- Local keyword optimization
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+---
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+# 6. Generative Virtual Staging Engine
 
-## License
-For open source projects, say how it is licensed.
+- Empty-room staging generation
+- Style transfer rendering
+- Seasonal staging themes
+- Buyer demographic targeting
+- Photorealistic rendering
+- Iterative refinement workflows
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+---
+
+# 7. Multi-Angle Scene Consistency Engine
+
+- Cross-image furniture consistency
+- Multi-view reconstruction
+- Object anchoring system
+- Perspective alignment enforcement
+
+---
+
+# 8. Marketing Export Toolkit
+
+- MLS-ready image exports
+- Social media export formats
+- Before/after sliders
+- Watermarking and branding
+- PDF brochure exports
+- Automated image ranking
+
+---
+
+# 9. Collaborative Staging Workspace
+
+- Multi-user project collaboration
+- Realtor/designer workflows
+- Annotation tools
+- Version history tracking
+- Approval workflows
+
+---
+
+# 10. Open Asset & Plugin Ecosystem
+
+- Plugin API system
+- Custom AI model integration
+- Community asset libraries
+- Scriptable layout rules
+- Extensible staging logic
+
+---
+
+# 11. AI Recommendation & Analytics Layer
+
+- Staging strategy optimization
+- Regional buyer preference modeling
+- Room prioritization scoring
+- Conversion optimization insights
+- A/B testing support
+
+---
+
+# 12. Listing Performance Feedback Loop
+
+- Listing engagement tracking:
+  - Views
+  - Saves
+  - Inquiries
+  - Days on market
+- Correlation analysis between:
+  - Staging
+  - Layouts
+  - Photography
+- Continuous recommendation improvement
+- Region-aware learning models
+
+---
+
+# 13. Privacy-First Deployment Model
+
+- Local deployment support
+- Cloud or hybrid deployment
+- No vendor lock-in
+- Transparent inference modes
+- Configurable data retention policies
+
+---
+
+# 14. Accessibility & UX Layer
+
+- One-click staging workflows
+- Guided onboarding
+- Plain-language AI explanations
+- Mobile-first support
+- Low-bandwidth processing modes
+
+---
+
+# 15. 3D Spatial Reconstruction Engine
+
+- Multi-image room reconstruction
+- Mesh-based modeling
+- Walkthrough simulation
+- Blender and Unreal export support
+
+---
+
+# 16. AR Home Staging Mode
+
+- Real-time AR staging
+- Mobile furniture placement
+- Interactive room visualization
+- Live style switching
+
+---
+
+# 17. Video Walkthrough Generation
+
+- Cinematic AI-generated tours
+- Automated camera paths
+- Voiceover generation
+- Music-assisted presentations
+
+---
+
+# 18. Lighting Intelligence System
+
+- Natural light direction analysis
+- Time-of-day simulation
+- Shadow realism correction
+- Window exposure balancing
+- Golden-hour optimization
+
+---
+
+# 19. Smart Decluttering Assistant
+
+- Clutter detection
+- Cleanup recommendations
+- Clean-room visualization
+- Pre-staging optimization
+
+---
+
+# 20. Buyer Psychology Simulation Engine
+
+- Buyer persona simulation
+- Emotional response prediction
+- Attention heatmaps
+- Drop-off risk analysis
+- Engagement scoring
+
+---
+
+# 21. Renovation Simulation Mode
+
+- Paint color visualization
+- Flooring replacement previews
+- Wall-removal simulation
+- Kitchen redesign visualization
+- Cost estimation overlays
+
+---
+
+# 22. Listing Performance Intelligence Dashboard
+
+- Post-listing analytics
+- Staging effectiveness tracking
+- Market benchmarking
+- Conversion funnel analysis
+
+---
+
+# 23. Real Estate Listing Autopilot
+
+- Automated publishing workflows
+- Multi-platform synchronization
+- Listing scheduling optimization
+
+---
+
+# 24. Competitive Market Gap Finder
+
+- Nearby listing analysis
+- Differentiation recommendations
+- Market positioning insights
+- Emotional and visual gap analysis
+
+---
+
+# 25. Adaptive Style Learning System
+
+- Brokerage-specific learning
+- Signature staging styles
+- High-performing layout reuse
+- Brand consistency enforcement
+
+---
+
+# 26. Furniture Marketplace & Mapping Layer
+
+- Real furniture matching
+- “Shop this room” mode
+- Budget-based staging variations
+- Optional affiliate integrations
+
+---
+
+# 27. Structural Constraint Intelligence
+
+- Load-bearing wall estimation
+- Beam and support detection
+- Electrical and HVAC mapping
+- Door swing clearance modeling
+- Collision-aware layouts
+- Accessibility compliance checks
+
+---
+
+# 28. Emotional Flow Mapping Engine
+
+- Whole-home emotional modeling
+- Entry impact scoring
+- Room-to-room continuity analysis
+- Narrative flow optimization
+
+---
+
+# 29. Voice-Controlled Staging Assistant
+
+- Natural language staging commands
+- Conversational layout updates
+- Hands-free workflow support
+
+---
+
+# 30. Insurance & Risk Visualization Layer
+
+- Flood risk visualization
+- Structural wear detection
+- Condition scoring
+- Insurance-ready reporting
+- Renovation liability warnings
+
+---
+
+# 31. Multi-Property Portfolio Optimization
+
+- Portfolio-wide analytics
+- Staging ROI tracking
+- Budget allocation recommendations
+- Cross-property comparisons
+
+---
+
+# 32. AI Negotiation Impact Predictor
+
+- Sale-price impact prediction
+- Negotiation leverage analysis
+- Offer probability forecasting
+- Staging ROI estimation
+
+---
+
+# 33. Live Staging for Video Calls
+
+- Real-time virtual staging
+- Dynamic buyer-specific customization
+- Live walkthrough enhancements
+
+---
+
+# 34. Sustainability & Eco Scoring
+
+- Eco-friendly staging recommendations
+- Sustainability scoring
+- Energy-efficiency visualization
+
+---
+
+# 35. Cross-Property Style Transfer Engine
+
+- Reuse successful aesthetics
+- Cross-listing style cloning
+- Style fingerprinting system
+
+---
+
+# System Philosophy
+
+CommonsHome is designed as:
+
+- A modular real estate intelligence platform
+- A community-driven open-source ecosystem
+- A transparent AI-assisted workflow system
+- A continuously learning market optimization engine
+
+The project is intended to evolve collaboratively through shared infrastructure, open standards, and interoperable services.
+
+---
+
+## License & Notice Requirements
+
+CommonsHome is released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
+By contributing to this project, you agree that your contributions will also be released under this license.
+
+Please note the following:
+
+- All contributions must comply with the **AGPL-3.0+** terms.  
+- Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
+- The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
+  Any update that adds new contributors or modifies attribution should also update `notice.md`. 
+- When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
+
+For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
+
+---
