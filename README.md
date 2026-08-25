@@ -1,5 +1,6 @@
 # CommonsHome
 **Where homes learn how to sell themselves.**
+- HTML Mirror:  [https://roxanneardary.com/commonshome-specification/](https://roxanneardary.com/commonshome-specification/)  
 
 ---
 
