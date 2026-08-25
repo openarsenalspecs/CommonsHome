@@ -1,6 +1,7 @@
 # CommonsHome
+**Where homes learn how to sell themselves.**
 
-## Where homes learn how to sell themselves.
+---
 
 CommonsHome is an open-source, modular AI platform for home staging, real estate marketing, spatial intelligence, and listing performance optimization.
 
